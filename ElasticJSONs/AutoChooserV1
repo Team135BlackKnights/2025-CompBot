@@ -1,0 +1,302 @@
+{
+  "version": 1.0,
+  "grid_size": 128,
+  "tabs": [
+    {
+      "name": "Teleoperated",
+      "grid_layout": {
+        "layouts": [],
+        "containers": []
+      }
+    },
+    {
+      "name": "Autonomous",
+      "grid_layout": {
+        "layouts": [],
+        "containers": []
+      }
+    },
+    {
+      "name": "AutoBuilder",
+      "grid_layout": {
+        "layouts": [],
+        "containers": [
+          {
+            "title": "Cycle1BranchTarget",
+            "x": 640.0,
+            "y": 0.0,
+            "width": 896.0,
+            "height": 128.0,
+            "type": "Split Button Chooser",
+            "properties": {
+              "topic": "/SmartDashboard/AutoToggles/Cycle1BranchTarget",
+              "period": 0.06
+            }
+          },
+          {
+            "title": "Cycle1LevelTarget",
+            "x": 1536.0,
+            "y": 0.0,
+            "width": 384.0,
+            "height": 128.0,
+            "type": "Split Button Chooser",
+            "properties": {
+              "topic": "/SmartDashboard/AutoToggles/Cycle1LevelTarget",
+              "period": 0.06
+            }
+          },
+          {
+            "title": "Cycle2BranchTarget",
+            "x": 640.0,
+            "y": 128.0,
+            "width": 896.0,
+            "height": 128.0,
+            "type": "Split Button Chooser",
+            "properties": {
+              "topic": "/SmartDashboard/AutoToggles/Cycle2BranchTarget",
+              "period": 0.06
+            }
+          },
+          {
+            "title": "Cycle2PickupTarget",
+            "x": 0.0,
+            "y": 128.0,
+            "width": 640.0,
+            "height": 128.0,
+            "type": "Split Button Chooser",
+            "properties": {
+              "topic": "/SmartDashboard/AutoToggles/Cycle2PickupTarget",
+              "period": 0.06
+            }
+          },
+          {
+            "title": "Cycle2LevelTarget",
+            "x": 1536.0,
+            "y": 128.0,
+            "width": 384.0,
+            "height": 128.0,
+            "type": "Split Button Chooser",
+            "properties": {
+              "topic": "/SmartDashboard/AutoToggles/Cycle2LevelTarget",
+              "period": 0.06
+            }
+          },
+          {
+            "title": "Cycle3BranchTarget",
+            "x": 640.0,
+            "y": 256.0,
+            "width": 896.0,
+            "height": 128.0,
+            "type": "Split Button Chooser",
+            "properties": {
+              "topic": "/SmartDashboard/AutoToggles/Cycle3BranchTarget",
+              "period": 0.06
+            }
+          },
+          {
+            "title": "Cycle3LevelTarget",
+            "x": 1536.0,
+            "y": 256.0,
+            "width": 384.0,
+            "height": 128.0,
+            "type": "Split Button Chooser",
+            "properties": {
+              "topic": "/SmartDashboard/AutoToggles/Cycle3LevelTarget",
+              "period": 0.06
+            }
+          },
+          {
+            "title": "Cycle3PickupTarget",
+            "x": 0.0,
+            "y": 256.0,
+            "width": 640.0,
+            "height": 128.0,
+            "type": "Split Button Chooser",
+            "properties": {
+              "topic": "/SmartDashboard/AutoToggles/Cycle3PickupTarget",
+              "period": 0.06
+            }
+          },
+          {
+            "title": "Cycle4BranchTarget",
+            "x": 640.0,
+            "y": 384.0,
+            "width": 896.0,
+            "height": 128.0,
+            "type": "Split Button Chooser",
+            "properties": {
+              "topic": "/SmartDashboard/AutoToggles/Cycle4BranchTarget",
+              "period": 0.06
+            }
+          },
+          {
+            "title": "Cycle4LevelTarget",
+            "x": 1536.0,
+            "y": 384.0,
+            "width": 384.0,
+            "height": 128.0,
+            "type": "Split Button Chooser",
+            "properties": {
+              "topic": "/SmartDashboard/AutoToggles/Cycle4LevelTarget",
+              "period": 0.06
+            }
+          },
+          {
+            "title": "Cycle4PickupTarget",
+            "x": 0.0,
+            "y": 384.0,
+            "width": 640.0,
+            "height": 128.0,
+            "type": "Split Button Chooser",
+            "properties": {
+              "topic": "/SmartDashboard/AutoToggles/Cycle4PickupTarget",
+              "period": 0.06
+            }
+          },
+          {
+            "title": "Cycle5BranchTarget",
+            "x": 640.0,
+            "y": 512.0,
+            "width": 896.0,
+            "height": 128.0,
+            "type": "Split Button Chooser",
+            "properties": {
+              "topic": "/SmartDashboard/AutoToggles/Cycle5BranchTarget",
+              "period": 0.06
+            }
+          },
+          {
+            "title": "Cycle5LevelTarget",
+            "x": 1536.0,
+            "y": 512.0,
+            "width": 384.0,
+            "height": 128.0,
+            "type": "Split Button Chooser",
+            "properties": {
+              "topic": "/SmartDashboard/AutoToggles/Cycle5LevelTarget",
+              "period": 0.06
+            }
+          },
+          {
+            "title": "Cycle5PickupTarget",
+            "x": 0.0,
+            "y": 512.0,
+            "width": 640.0,
+            "height": 128.0,
+            "type": "Split Button Chooser",
+            "properties": {
+              "topic": "/SmartDashboard/AutoToggles/Cycle5PickupTarget",
+              "period": 0.06
+            }
+          },
+          {
+            "title": "Cycle6BranchTarget",
+            "x": 640.0,
+            "y": 640.0,
+            "width": 896.0,
+            "height": 128.0,
+            "type": "Split Button Chooser",
+            "properties": {
+              "topic": "/SmartDashboard/AutoToggles/Cycle6BranchTarget",
+              "period": 0.06
+            }
+          },
+          {
+            "title": "Cycle6LevelTarget",
+            "x": 1536.0,
+            "y": 640.0,
+            "width": 384.0,
+            "height": 128.0,
+            "type": "Split Button Chooser",
+            "properties": {
+              "topic": "/SmartDashboard/AutoToggles/Cycle6LevelTarget",
+              "period": 0.06
+            }
+          },
+          {
+            "title": "Cycle6PickupTarget",
+            "x": 0.0,
+            "y": 640.0,
+            "width": 640.0,
+            "height": 128.0,
+            "type": "Split Button Chooser",
+            "properties": {
+              "topic": "/SmartDashboard/AutoToggles/Cycle6PickupTarget",
+              "period": 0.06
+            }
+          },
+          {
+            "title": "HumanPlayerWaitTime",
+            "x": 512.0,
+            "y": 0.0,
+            "width": 128.0,
+            "height": 128.0,
+            "type": "Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/TunableNumbers/AutoToggles/HumanPlayerWaitTime",
+              "period": 0.06,
+              "data_type": "double",
+              "show_submit_button": false
+            }
+          },
+          {
+            "title": "ToleranceDuringRoughLineup",
+            "x": 0.0,
+            "y": 0.0,
+            "width": 128.0,
+            "height": 128.0,
+            "type": "Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/TunableNumbers/PathFollowing/ToleranceDuringRoughLineup",
+              "period": 0.06,
+              "data_type": "double",
+              "show_submit_button": false
+            }
+          },
+          {
+            "title": "MaxAcceleration",
+            "x": 128.0,
+            "y": 0.0,
+            "width": 128.0,
+            "height": 128.0,
+            "type": "Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/TunableNumbers/PathFollowing/MaxAcceleration",
+              "period": 0.06,
+              "data_type": "double",
+              "show_submit_button": false
+            }
+          },
+          {
+            "title": "MaxLinearSpeed",
+            "x": 256.0,
+            "y": 0.0,
+            "width": 128.0,
+            "height": 128.0,
+            "type": "Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/TunableNumbers/PathFollowing/MaxLinearSpeed",
+              "period": 0.06,
+              "data_type": "double",
+              "show_submit_button": false
+            }
+          },
+          {
+            "title": "ToleranceBeforeCustom",
+            "x": 384.0,
+            "y": 0.0,
+            "width": 128.0,
+            "height": 128.0,
+            "type": "Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/TunableNumbers/PathFollowing/ToleranceBeforeCustom",
+              "period": 0.06,
+              "data_type": "double",
+              "show_submit_button": false
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
