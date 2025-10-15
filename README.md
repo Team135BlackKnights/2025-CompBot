@@ -1,4 +1,4 @@
-# 135 Blocks
+# 135 Consul
 ![blocks_logo](https://github.com/Team135BlackKnights/135-Blocks/assets/49589065/488cddd6-688f-4a2d-b0a6-cc395535b318)
 This is meant to be a template-based framework for FRC programming.
 
